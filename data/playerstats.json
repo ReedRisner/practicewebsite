@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:42:03.896090",
+  "lastUpdated": "2026-12-19T11:09:25.314463",
   "team": "Kentucky",
   "dataSource": "https://api.collegebasketballdata.com",
   "seasonsIncluded": [
@@ -2271,56 +2271,6 @@
             "total": 3.7,
             "totalPer40": 0.135
           },
-          "shootingStats": {
-            "trackedShots": 374,
-            "freeThrowRate": 33.2,
-            "assistedPct": 18.2,
-            "dunks": {
-              "attempted": 11,
-              "made": 11,
-              "pct": 100,
-              "assisted": 6,
-              "assistedPct": 54.5
-            },
-            "layups": {
-              "attempted": 68,
-              "made": 40,
-              "pct": 58.8,
-              "assisted": 12,
-              "assistedPct": 30
-            },
-            "tipIns": {
-              "attempted": 3,
-              "made": 3,
-              "pct": 100
-            },
-            "twoPointJumpers": {
-              "attempted": 121,
-              "made": 46,
-              "pct": 38,
-              "assisted": 10,
-              "assistedPct": 21.7
-            },
-            "threePointJumpers": {
-              "attempted": 171,
-              "made": 62,
-              "pct": 36.3,
-              "assisted": 40,
-              "assistedPct": 64.5
-            },
-            "freeThrows": {
-              "attempted": 124,
-              "made": 99,
-              "pct": 79.8
-            },
-            "attemptsBreakdown": {
-              "dunks": 2.9,
-              "layups": 18.2,
-              "tipIns": 0.8,
-              "twoPointJumpers": 32.4,
-              "threePointJumpers": 45.7
-            }
-          },
           "perGameAverages": {
             "points": 13.47,
             "rebounds": 2.47,
@@ -2421,56 +2371,6 @@
             "defensive": 1.3,
             "total": 4.6,
             "totalPer40": 0.156
-          },
-          "shootingStats": {
-            "trackedShots": 503,
-            "freeThrowRate": 42.9,
-            "assistedPct": 22.5,
-            "dunks": {
-              "attempted": 50,
-              "made": 45,
-              "pct": 90,
-              "assisted": 27,
-              "assistedPct": 60
-            },
-            "layups": {
-              "attempted": 166,
-              "made": 94,
-              "pct": 56.6,
-              "assisted": 40,
-              "assistedPct": 42.6
-            },
-            "tipIns": {
-              "attempted": 9,
-              "made": 5,
-              "pct": 55.6
-            },
-            "twoPointJumpers": {
-              "attempted": 143,
-              "made": 45,
-              "pct": 31.5,
-              "assisted": 11,
-              "assistedPct": 24.4
-            },
-            "threePointJumpers": {
-              "attempted": 135,
-              "made": 45,
-              "pct": 33.3,
-              "assisted": 35,
-              "assistedPct": 77.8
-            },
-            "freeThrows": {
-              "attempted": 216,
-              "made": 158,
-              "pct": 73.1
-            },
-            "attemptsBreakdown": {
-              "dunks": 9.9,
-              "layups": 33,
-              "tipIns": 1.8,
-              "twoPointJumpers": 28.4,
-              "threePointJumpers": 26.8
-            }
           },
           "perGameAverages": {
             "points": 18.64,
@@ -2573,56 +2473,6 @@
             "total": 0.9,
             "totalPer40": 0.125
           },
-          "shootingStats": {
-            "trackedShots": 62,
-            "freeThrowRate": 37.1,
-            "assistedPct": 32.3,
-            "dunks": {
-              "attempted": 1,
-              "made": 1,
-              "pct": 100,
-              "assisted": 1,
-              "assistedPct": 100
-            },
-            "layups": {
-              "attempted": 5,
-              "made": 3,
-              "pct": 60,
-              "assisted": 1,
-              "assistedPct": 33.3
-            },
-            "tipIns": {
-              "attempted": 1,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 4,
-              "made": 1,
-              "pct": 25,
-              "assisted": 1,
-              "assistedPct": 100
-            },
-            "threePointJumpers": {
-              "attempted": 51,
-              "made": 17,
-              "pct": 33.3,
-              "assisted": 17,
-              "assistedPct": 100
-            },
-            "freeThrows": {
-              "attempted": 23,
-              "made": 19,
-              "pct": 82.6
-            },
-            "attemptsBreakdown": {
-              "dunks": 1.6,
-              "layups": 8.1,
-              "tipIns": 1.6,
-              "twoPointJumpers": 6.5,
-              "threePointJumpers": 82.3
-            }
-          },
           "perGameAverages": {
             "points": 2.96,
             "rebounds": 2.3,
@@ -2723,56 +2573,6 @@
             "defensive": 0.8,
             "total": 1.6,
             "totalPer40": 0.11
-          },
-          "shootingStats": {
-            "trackedShots": 124,
-            "freeThrowRate": 35.5,
-            "assistedPct": 33.9,
-            "dunks": {
-              "attempted": 23,
-              "made": 21,
-              "pct": 91.3,
-              "assisted": 19,
-              "assistedPct": 90.5
-            },
-            "layups": {
-              "attempted": 44,
-              "made": 26,
-              "pct": 59.1,
-              "assisted": 10,
-              "assistedPct": 38.5
-            },
-            "tipIns": {
-              "attempted": 6,
-              "made": 3,
-              "pct": 50
-            },
-            "twoPointJumpers": {
-              "attempted": 34,
-              "made": 15,
-              "pct": 44.1,
-              "assisted": 9,
-              "assistedPct": 60
-            },
-            "threePointJumpers": {
-              "attempted": 17,
-              "made": 4,
-              "pct": 23.5,
-              "assisted": 4,
-              "assistedPct": 100
-            },
-            "freeThrows": {
-              "attempted": 44,
-              "made": 26,
-              "pct": 59.1
-            },
-            "attemptsBreakdown": {
-              "dunks": 18.5,
-              "layups": 35.5,
-              "tipIns": 4.8,
-              "twoPointJumpers": 27.4,
-              "threePointJumpers": 13.7
-            }
           },
           "perGameAverages": {
             "points": 4.67,
@@ -2875,56 +2675,6 @@
             "total": 3.1,
             "totalPer40": 0.127
           },
-          "shootingStats": {
-            "trackedShots": 260,
-            "freeThrowRate": 23.1,
-            "assistedPct": 28.8,
-            "dunks": {
-              "attempted": 17,
-              "made": 15,
-              "pct": 88.2,
-              "assisted": 9,
-              "assistedPct": 60
-            },
-            "layups": {
-              "attempted": 36,
-              "made": 17,
-              "pct": 47.2,
-              "assisted": 6,
-              "assistedPct": 35.3
-            },
-            "tipIns": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 29,
-              "made": 8,
-              "pct": 27.6,
-              "assisted": 3,
-              "assistedPct": 37.5
-            },
-            "threePointJumpers": {
-              "attempted": 178,
-              "made": 73,
-              "pct": 41,
-              "assisted": 57,
-              "assistedPct": 78.1
-            },
-            "freeThrows": {
-              "attempted": 60,
-              "made": 50,
-              "pct": 83.3
-            },
-            "attemptsBreakdown": {
-              "dunks": 6.5,
-              "layups": 13.8,
-              "tipIns": 0,
-              "twoPointJumpers": 11.2,
-              "threePointJumpers": 68.5
-            }
-          },
           "perGameAverages": {
             "points": 9.69,
             "rebounds": 2.75,
@@ -3025,56 +2775,6 @@
             "defensive": 0,
             "total": -0.1,
             "totalPer40": -0.444
-          },
-          "shootingStats": {
-            "trackedShots": 6,
-            "freeThrowRate": 0,
-            "assistedPct": 16.7,
-            "dunks": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "layups": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "tipIns": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "threePointJumpers": {
-              "attempted": 6,
-              "made": 1,
-              "pct": 16.7,
-              "assisted": 1,
-              "assistedPct": 100
-            },
-            "freeThrows": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "attemptsBreakdown": {
-              "dunks": 0,
-              "layups": 0,
-              "tipIns": 0,
-              "twoPointJumpers": 0,
-              "threePointJumpers": 100
-            }
           },
           "perGameAverages": {
             "points": 0.43,
@@ -3177,56 +2877,6 @@
             "total": 0.4,
             "totalPer40": 0.096
           },
-          "shootingStats": {
-            "trackedShots": 67,
-            "freeThrowRate": 40.3,
-            "assistedPct": 6,
-            "dunks": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "layups": {
-              "attempted": 26,
-              "made": 11,
-              "pct": 42.3,
-              "assisted": 1,
-              "assistedPct": 9.1
-            },
-            "tipIns": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 17,
-              "made": 8,
-              "pct": 47.1,
-              "assisted": 1,
-              "assistedPct": 12.5
-            },
-            "threePointJumpers": {
-              "attempted": 24,
-              "made": 5,
-              "pct": 20.8,
-              "assisted": 2,
-              "assistedPct": 40
-            },
-            "freeThrows": {
-              "attempted": 27,
-              "made": 19,
-              "pct": 70.4
-            },
-            "attemptsBreakdown": {
-              "dunks": 0,
-              "layups": 38.8,
-              "tipIns": 0,
-              "twoPointJumpers": 25.4,
-              "threePointJumpers": 35.8
-            }
-          },
           "perGameAverages": {
             "points": 8.0,
             "rebounds": 2.11,
@@ -3327,56 +2977,6 @@
             "defensive": 0.4,
             "total": 1.4,
             "totalPer40": 0.126
-          },
-          "shootingStats": {
-            "trackedShots": 107,
-            "freeThrowRate": 20.6,
-            "assistedPct": 31.8,
-            "dunks": {
-              "attempted": 6,
-              "made": 6,
-              "pct": 100,
-              "assisted": 2,
-              "assistedPct": 33.3
-            },
-            "layups": {
-              "attempted": 18,
-              "made": 12,
-              "pct": 66.7,
-              "assisted": 6,
-              "assistedPct": 50
-            },
-            "tipIns": {
-              "attempted": 3,
-              "made": 1,
-              "pct": 33.3
-            },
-            "twoPointJumpers": {
-              "attempted": 2,
-              "made": 1,
-              "pct": 50,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "threePointJumpers": {
-              "attempted": 78,
-              "made": 28,
-              "pct": 35.9,
-              "assisted": 26,
-              "assistedPct": 92.9
-            },
-            "freeThrows": {
-              "attempted": 22,
-              "made": 21,
-              "pct": 95.5
-            },
-            "attemptsBreakdown": {
-              "dunks": 5.6,
-              "layups": 16.8,
-              "tipIns": 2.8,
-              "twoPointJumpers": 1.9,
-              "threePointJumpers": 72.9
-            }
           },
           "perGameAverages": {
             "points": 6.04,
@@ -3479,56 +3079,6 @@
             "total": 0,
             "totalPer40": 0
           },
-          "shootingStats": {
-            "trackedShots": 14,
-            "freeThrowRate": 92.9,
-            "assistedPct": 28.6,
-            "dunks": {
-              "attempted": 1,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "layups": {
-              "attempted": 6,
-              "made": 4,
-              "pct": 66.7,
-              "assisted": 3,
-              "assistedPct": 75
-            },
-            "tipIns": {
-              "attempted": 4,
-              "made": 3,
-              "pct": 75
-            },
-            "twoPointJumpers": {
-              "attempted": 3,
-              "made": 1,
-              "pct": 33.3,
-              "assisted": 1,
-              "assistedPct": 100
-            },
-            "threePointJumpers": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "freeThrows": {
-              "attempted": 13,
-              "made": 4,
-              "pct": 30.8
-            },
-            "attemptsBreakdown": {
-              "dunks": 7.1,
-              "layups": 42.9,
-              "tipIns": 28.6,
-              "twoPointJumpers": 21.4,
-              "threePointJumpers": 0
-            }
-          },
           "perGameAverages": {
             "points": 5.0,
             "rebounds": 5.0,
@@ -3629,56 +3179,6 @@
             "defensive": 0,
             "total": 0,
             "totalPer40": 0
-          },
-          "shootingStats": {
-            "trackedShots": 1,
-            "freeThrowRate": 200,
-            "assistedPct": 100,
-            "dunks": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "layups": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "tipIns": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "threePointJumpers": {
-              "attempted": 1,
-              "made": 1,
-              "pct": 100,
-              "assisted": 1,
-              "assistedPct": 100
-            },
-            "freeThrows": {
-              "attempted": 2,
-              "made": 1,
-              "pct": 50
-            },
-            "attemptsBreakdown": {
-              "dunks": 0,
-              "layups": 0,
-              "tipIns": 0,
-              "twoPointJumpers": 0,
-              "threePointJumpers": 100
-            }
           },
           "perGameAverages": {
             "points": 0.57,
@@ -3781,56 +3281,6 @@
             "total": 1.3,
             "totalPer40": 0.103
           },
-          "shootingStats": {
-            "trackedShots": 82,
-            "freeThrowRate": 12.2,
-            "assistedPct": 35.4,
-            "dunks": {
-              "attempted": 8,
-              "made": 7,
-              "pct": 87.5,
-              "assisted": 7,
-              "assistedPct": 100
-            },
-            "layups": {
-              "attempted": 21,
-              "made": 14,
-              "pct": 66.7,
-              "assisted": 10,
-              "assistedPct": 71.4
-            },
-            "tipIns": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 12,
-              "made": 7,
-              "pct": 58.3,
-              "assisted": 2,
-              "assistedPct": 28.6
-            },
-            "threePointJumpers": {
-              "attempted": 41,
-              "made": 11,
-              "pct": 26.8,
-              "assisted": 10,
-              "assistedPct": 90.9
-            },
-            "freeThrows": {
-              "attempted": 10,
-              "made": 5,
-              "pct": 50
-            },
-            "attemptsBreakdown": {
-              "dunks": 9.8,
-              "layups": 25.6,
-              "tipIns": 0,
-              "twoPointJumpers": 14.6,
-              "threePointJumpers": 50
-            }
-          },
           "perGameAverages": {
             "points": 5.47,
             "rebounds": 4.0,
@@ -3932,56 +3382,6 @@
             "total": 0.9,
             "totalPer40": 0.086
           },
-          "shootingStats": {
-            "trackedShots": 150,
-            "freeThrowRate": 16.7,
-            "assistedPct": 20.7,
-            "dunks": {
-              "attempted": 1,
-              "made": 1,
-              "pct": 100,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "layups": {
-              "attempted": 25,
-              "made": 15,
-              "pct": 60,
-              "assisted": 5,
-              "assistedPct": 33.3
-            },
-            "tipIns": {
-              "attempted": 0,
-              "made": 0,
-              "pct": 0
-            },
-            "twoPointJumpers": {
-              "attempted": 33,
-              "made": 13,
-              "pct": 39.4,
-              "assisted": 3,
-              "assistedPct": 23.1
-            },
-            "threePointJumpers": {
-              "attempted": 91,
-              "made": 31,
-              "pct": 34.1,
-              "assisted": 23,
-              "assistedPct": 74.2
-            },
-            "freeThrows": {
-              "attempted": 25,
-              "made": 22,
-              "pct": 88
-            },
-            "attemptsBreakdown": {
-              "dunks": 0.7,
-              "layups": 16.7,
-              "tipIns": 0,
-              "twoPointJumpers": 22,
-              "threePointJumpers": 60.7
-            }
-          },
           "perGameAverages": {
             "points": 4.94,
             "rebounds": 1.06,
@@ -4082,56 +3482,6 @@
             "defensive": 1.1,
             "total": 3.2,
             "totalPer40": 0.157
-          },
-          "shootingStats": {
-            "trackedShots": 165,
-            "freeThrowRate": 76.4,
-            "assistedPct": 38.8,
-            "dunks": {
-              "attempted": 42,
-              "made": 38,
-              "pct": 90.5,
-              "assisted": 36,
-              "assistedPct": 94.7
-            },
-            "layups": {
-              "attempted": 73,
-              "made": 31,
-              "pct": 42.5,
-              "assisted": 19,
-              "assistedPct": 61.3
-            },
-            "tipIns": {
-              "attempted": 12,
-              "made": 9,
-              "pct": 75
-            },
-            "twoPointJumpers": {
-              "attempted": 35,
-              "made": 18,
-              "pct": 51.4,
-              "assisted": 9,
-              "assistedPct": 50
-            },
-            "threePointJumpers": {
-              "attempted": 3,
-              "made": 0,
-              "pct": 0,
-              "assisted": 0,
-              "assistedPct": 0
-            },
-            "freeThrows": {
-              "attempted": 126,
-              "made": 88,
-              "pct": 69.8
-            },
-            "attemptsBreakdown": {
-              "dunks": 25.5,
-              "layups": 44.2,
-              "tipIns": 7.3,
-              "twoPointJumpers": 21.2,
-              "threePointJumpers": 1.8
-            }
           },
           "perGameAverages": {
             "points": 7.78,
